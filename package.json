@@ -1,0 +1,5 @@
+{
+  "name": "control-e2e-target",
+  "private": true,
+  "scripts": { "test": "node greet.test.js" }
+}
